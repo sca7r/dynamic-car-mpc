@@ -21,6 +21,11 @@ False`) and is what the pygame sim uses.
 
 ![demo](demo.gif)
 
+<p align="center">
+  <img src="docs/images/lora.webp" alt="Lora, the red car the controller drives" width="49%">
+  <img src="docs/images/lora_back.webp" alt="Lora from behind" width="49%">
+</p>
+
 ---
 
 ## Table of contents
